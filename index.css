@@ -1,0 +1,32 @@
+
+body{
+    background-color: #0f172a;
+    align-items: center;
+}
+.box {
+      width: 900px;
+      height: 500px;
+      background-color: rgb(18, 36, 36);
+      display: flex;
+      justify-content: center; /* ჰორიზონტალურად შუაში */
+      align-items: center;     /* ვერტიკალურად შუაში */
+      border-radius: 10px;
+      font-size: 20px;
+      font-weight: bold;
+      color: azure;
+    }
+    h1 {
+    margin-top: 30px;
+    margin-bottom: 50px;
+}
+body {
+      background-color: #0f172a; /* მუქი ლურჯი ფონზე */
+      height: 100vh; /* სრული ეკრანი */
+      display: flex;
+      justify-content: center; /* ჰორიზონტალურად შუაში */
+      align-items: center;     /* ვერტიკალურად შუაში */
+      margin: 0;
+    }
+.password-boxes { background: rgb(7, 7, 7); padding: 30px; border-radius: 15px; text-align: center; }
+.squarefeet { width: 100%; padding: 10px; margin-bottom: 15px; }
+button { background: #4CAF50; color: white; padding: 10px 20px; border-radius: 10px; }
